@@ -1,0 +1,6 @@
+{
+  "name": "Tide & Harvest",
+  "description": "Fresh market e-commerce for orchard fruits, hydroponic vegetables, and wet & dry coastal seafood with real-time inventory, multi-method payment gateway, and vendor sales dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
